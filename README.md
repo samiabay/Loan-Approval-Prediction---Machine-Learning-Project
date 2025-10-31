@@ -179,7 +179,7 @@ This project is created for educational purposes.
 
 ## 🙏 Acknowledgments
 
-- Dataset source: [Add source if applicable]
+- Dataset source: Kaggle
 - Inspiration from various loan prediction projects
 - Scikit-learn documentation and community
 
@@ -188,4 +188,5 @@ This project is created for educational purposes.
 For questions or feedback, please reach out to bayloul.samia1108@gmail.com
 
 **Note**: This is an educational project for demonstrating machine learning techniques in loan approval prediction. It should not be used for actual loan decision-making without proper validation and regulatory compliance.
+
 
